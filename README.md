@@ -1,0 +1,2 @@
+# GLOBAL-CORPORATION
+attention
